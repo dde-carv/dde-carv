@@ -75,29 +75,6 @@ int main(void)
 
 ---
 
-### 🌟 Featured Projects
-
-<!--
-  Pin your best repos here. Replace REPO_NAME with real repo names and remove this comment wrapper.
-
-<p align="center">
-  <a href="https://github.com/dde-carv/REPO_NAME">
-    <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=dde-carv&repo=REPO_NAME&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000" alt="REPO_NAME" />
-  </a>
-  <a href="https://github.com/dde-carv/REPO_NAME">
-    <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/pin/?username=dde-carv&repo=REPO_NAME&theme=tokyonight&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000" alt="REPO_NAME" />
-  </a>
-</p>
--->
-
-| Project | What it is | Stack |
-|---|---|---|
-| [project-one](https://github.com/dde-carv) | One-line description of what it does | `C` |
-| [project-two](https://github.com/dde-carv) | One-line description of what it does | `Docker` `Nginx` |
-| [project-three](https://github.com/dde-carv) | One-line description of what it does | `C++` |
-
----
-
 ### 📊 GitHub Stats
 
 <p align="center">
