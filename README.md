@@ -88,10 +88,6 @@ int main(void)
 
 ### 📈 Contribution Graph
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dde-carv&bg_color=00000000&color=2f81f7&line=2f81f7&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
 <!-- 🐍 Snake: works once .github/workflows/snake.yml is added to this repo (see below) -->
 <p align="center">
   <picture>
